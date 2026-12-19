@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "month": "2026-12",
-  "generated_at": "2026-12-18T18:29:28Z",
-  "total_gross_cost": 1.249195,
-  "total_credits": -1.249195,
+  "generated_at": "2026-12-19T17:57:30Z",
+  "total_gross_cost": 1.260848,
+  "total_credits": -1.260848,
   "total_net_cost": 0.0,
   "currency": "USD",
   "daily_detail": [
@@ -768,6 +768,51 @@
       "service": "Amazon Simple Storage Service",
       "gross_cost": 0.001147,
       "credits": -0.001147,
+      "net_cost": 0.0,
+      "currency": "USD",
+      "attributes": {}
+    },
+    {
+      "date": "2026-12-18",
+      "service": "AWS Cost Explorer",
+      "gross_cost": 0.01,
+      "credits": -0.01,
+      "net_cost": 0.0,
+      "currency": "USD",
+      "attributes": {}
+    },
+    {
+      "date": "2026-12-18",
+      "service": "AWS Payment Cryptography",
+      "gross_cost": 0.0,
+      "credits": 0.0,
+      "net_cost": 0.0,
+      "currency": "USD",
+      "attributes": {}
+    },
+    {
+      "date": "2026-12-18",
+      "service": "Amazon Route 53",
+      "gross_cost": 0.000492,
+      "credits": -0.000492,
+      "net_cost": 0.0,
+      "currency": "USD",
+      "attributes": {}
+    },
+    {
+      "date": "2026-12-18",
+      "service": "Amazon Simple Email Service",
+      "gross_cost": 0.0,
+      "credits": 0.0,
+      "net_cost": 0.0,
+      "currency": "USD",
+      "attributes": {}
+    },
+    {
+      "date": "2026-12-18",
+      "service": "Amazon Simple Storage Service",
+      "gross_cost": 0.001161,
+      "credits": -0.001161,
       "net_cost": 0.0,
       "currency": "USD",
       "attributes": {}
